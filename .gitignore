@@ -1,0 +1,10 @@
+build/
+.vs/
+out/
+bin/
+obj/
+*.user
+*.pdb
+*.ilk
+*.ipdb
+*.iobj

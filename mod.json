@@ -1,0 +1,17 @@
+{
+	"geode": "5.5.3",
+	"gd": {
+		"win": "2.2081",
+		"android": "2.2081",
+		"mac": "2.2081",
+		"ios": "2.2081"
+	},
+	"id": "floren.bpm-pulse-generator",
+	"name": "BPM Pulse Generator",
+	"version": "v1.0.0",
+	"developer": "Floren",
+	"description": "generates impulse triggers for any bpm at your level",
+	"dependencies": {
+		"geode.node-ids": ">=v1.20.0"
+	}
+}
